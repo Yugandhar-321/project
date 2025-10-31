@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .body{
+background-color: azure;
+margin: 0px;
+    }
+
+#form1{
+
+display: grid;
+margin-top: 150px;
+margin-left: 650px;
+row-gap: 10px;
+background-color: rgb(42, 114, 165);
+padding: 30px;
+border: 3px solid black;
+border-radius: 10px;
+width: 300px;
+box-sizing: border-box;
+color: white;
+text-align: center;
+height: 400px;
+}
+
+.name{
+  text-align: center;
+  
+}
+.number{
+    text-align: center;
+}
+.email{
+    text-align: center;
+}
+.submit{
+    text-align: center;
+}
+.reset{
+    text-align: center;
+}
+</style>
+<body class="body">
+    <form id="form1" action="22.html">
+        <div class="name">
+        <label for="name">NAME:</label>
+        <input type="text" id="name" required><br>
+        </div>
+
+        <div class="number">
+        <label for="number">number:</label>
+        <input type="number" id="number" required placeholder="e.g9876543210" >
+        <br>
+        </div>
+
+        <div class="email">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required>
+        <br>
+        </div>
+
+        <div class="submit">
+        <button type="submit" id="submit">submit</button>
+        <br>
+        </div>
+        <div class="reset">
+        <button type="reset">Reset</button>
+        </div>
+        
+    </form>
+
+    <script>
+        const form=document.getElementById('form1');
+        form.addEventListener('submit',function(event){
+           
+
+            const name=document.getElementById('name').value.trim();
+            const mobile=document.getElementById('number').value.trim();
+            const email=document.getElementById('email').value.trim();
+
+
+            const namevalid = /^[a-zA-Z\s-]+$/.test(name);
+            const mobilevalid=/^(?:\+91|0)?[789]\d{9}$/.test(mobile);
+            const emailvalid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+         if(!namevalid){
+         alert('Enter a valid name(letters,spaces,hypens only).');
+         return;
+         }
+
+         if(!mobilevalid){
+         alert('Enter a valid number(start with 6,7,8 or 9).');
+         return;
+         }
+
+          if(!emailvalid){
+         alert('Enter a valid email adress.');
+         return;
+         }
+
+        
+         form.submit();
+         form.reset();
+        });
+
+
+        const btn=document.getElementById("submit");
+        btn.addEventListener('mouseover',function(){
+           btn.style.backgroundColor="hotpink";
+        });
+
+        const form2=document.getElementById("form1");
+        form2.addEventListener('mouseover',function(){
+            form2.style.transition='transform 0.3s ease';
+            form2.style.transform='scale(1.5)';
+        });
+
+        const form3=document.getElementById("form1");
+        form3.addEventListener('mouseout',function(){
+     form3.style.transform='scale(1)';
+            });
+    </script>
+</body>
+</html>

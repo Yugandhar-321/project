@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .body{
+            background-color:azure ;
+            margin: 0px;
+        }
+
+
+        .container{
+         display: grid;
+       grid-template-rows: 12fr;
+         color:plum;
+         background-color: black;
+          text-align: center;
+          position: relative;
+        }
+        .img1 span{
+           display: block; /* make span a block so it appears below the image */
+  text-align: center;
+  margin-top: 5px;
+  font-weight: bold;
+  color: plum;
+  border: none; /* no border */
+  box-shadow: none; 
+        }
+.img2 span{
+   display: block; /* make span a block so it appears below the image */
+  text-align: center;
+  margin-top: 5px;
+  font-weight: bold;
+  color: plum;
+  border: none; /* no border */
+  box-shadow: none; 
+}
+
+.img3 span{
+   display: block; /* make span a block so it appears below the image */
+  text-align: center;
+  margin-top: 5px;
+  font-weight: bold;
+  color: plum;
+  border: none; /* no border */
+  box-shadow: none;
+  column-gap: 100px; 
+}
+.img4 span{
+   display: block; /* make span a block so it appears below the image */
+  text-align: center;
+  margin-top: 5px;
+  font-weight: bold;
+  color: plum;
+  border: none; /* no border */
+  box-shadow: none; 
+}
+
+        #po{
+          position: fixed;
+          bottom: 0px;
+         right: 0px;
+         
+
+
+        }
+        .main{
+           font-size: 30px;
+        }
+
+        .con2{
+          display: grid;  
+          grid-template-columns: 1fr 8fr;
+          
+        }
+
+.bar{
+      margin-left: 2px;
+      background-color: darkslategray;
+      text-decoration: none;
+      height: 900px;
+   margin-top: 5px;
+}
+.ul{
+      list-style-type: none;
+}
+.p1{
+    display: flex;
+ flex-wrap: wrap;
+
+ align-items: center;
+    column-gap: 80px;
+    row-gap: 30px;
+ 
+  
+    padding-left: 120px;
+}
+.p{
+    margin-left: 10px;
+}
+.img4{
+    padding-right: 40px;
+}
+  
+.th{
+    display: grid;
+    grid-template-columns: 1fr;
+  justify-items: center;
+    background-color: azure;
+    padding: 10px;
+}
+  </style>
+</head>
+<body class="body">
+
+    <div class="container">
+<p class="main">S.V.INTERIOR</p>
+    </div>
+
+    <div class="con2">
+
+        <div class="bar" id="side">
+        <label for="design">CHOOSE DEIGN:</label>
+<select name="" id="design">
+   <option value="MODERN">MODERN</option>
+   <option value="INDUSTRIAL">INDUSTRIAL</option>
+   <option value="COOPERATE">COOPERATE</option>
+</select>
+
+<ul class="ul" id="ul">
+    <li>HOME</li>
+    <li>ABOUT</li>
+    <li>CONTACT</li>
+</ul>
+
+
+</div>
+
+<div class="p1">
+<p class="p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam dolores placeat temporibus pariatur expedita quaerat beatae. Quibusdam, ea dolorum aperiam accusantium voluptate, quaerat officia, voluptatum neque reiciendis repudiandae rerum voluptatibus?</p>
+
+<div class="img1">
+  <div class="img1con">
+    <img src="./pic4.jpg" alt="" width="400px" height="200px">
+  </div>
+    <span>price:2000</span>
+</div>
+
+<div class="img2">
+  <div class="img1con">
+    <img src="./pic3.jpg" alt="" width="400px" height="200px">
+  </div>
+    <span>price:3000</span>
+</div>
+
+<div class="img3">
+  <div class="img1con">
+    <img src="./pic1.jpg" alt="" width="400px" height="200px">
+  </div>
+    <span>price:3000</span>
+</div>
+
+<div class="img4">
+  <div class="img1con">
+    <img src="./pic2.jpg" alt="" width="400px" height="200px">
+</div>
+<span>price:4000</span></div>
+</div>
+    </div>
+    <span class="th"><i>THANK YOU</i></span>
+<br>
+<div id="po">
+  <a href="https://wa.me/" target="_blank" rel="noopener">
+<img src="./what.png" alt="" height="100px" width="100px" >
+  </a>
+</div>
+
+
+    <script>
+//header
+const con=document.getElementsByClassName("main")[0];
+con.addEventListener('mouseover',function(){
+  con.style.color="rgb(255, 99, 71)";
+});
+const con1=document.getElementsByClassName("main")[0];
+con1.addEventListener('mouseout',function(){
+  con1.style.color='plum';
+});
+//whats img
+const po1=document.getElementById('po');
+po1.addEventListener('mouseover',function(){
+po1.style.transform="scale(1.5)" ;
+
+});
+
+const po2=document.getElementById('po');
+po2.addEventListener('mouseout',function(){
+  po2.style.transform="scale(1)"
+});
+
+//image border
+let img=document.getElementsByClassName("img1con")[0];
+img.addEventListener("mouseover",function(){
+    img.style.transform="scale(1.1)"
+    img.style.border='2px solid green';
+    img.style.borderRadius='2px';
+    img.style.boxShadow='5px 5px 15px rgba(0, 0, 0, 0.3)';
+});
+img.addEventListener("mouseout",function(){
+    img.style.transform="scale(1)";
+});
+
+//img2
+let img2=document.getElementsByClassName("img1con")[1];
+img2.addEventListener("mouseover",function(){
+    img2.style.transform="scale(1.1)"
+    img2.style.border='2px solid green';
+    img2.style.borderRadius='2px';
+    img2.style.boxShadow='5px 5px 15px rgba(0, 0, 0, 0.3)';
+});
+img2.addEventListener("mouseout",function(){
+    img2.style.transform="scale(1)";
+});
+//img3
+let img3=document.getElementsByClassName("img1con")[2];
+img3.addEventListener("mouseover",function(){
+    img3.style.transform="scale(1.1)"
+    img3.style.border='2px solid green';
+    img3.style.borderRadius='2px';
+    img3.style.boxShadow='5px 5px 15px rgba(0, 0, 0, 0.3)';
+});
+img3.addEventListener("mouseout",function(){
+    img3.style.transform="scale(1)";
+});
+//img4
+let img4=document.getElementsByClassName("img1con")[3];
+img4.addEventListener("mouseover",function(){
+    img4.style.transform="scale(1.1)"
+    img4.style.border='2px solid green';
+    img4.style.borderRadius='2px';
+    img4.style.boxShadow='5px 5px 15px rgba(0, 0, 0, 0.3)';
+});
+img4.addEventListener("mouseout",function(){
+    img4.style.transform="scale(1)";
+});
+
+
+const side=document.getElementById("side");
+side.addEventListener("change",function(){
+  let u= document.getElementById("ul");
+setTimeout(()=>{
+   u.style.display= "none";
+},500);
+});
+    </script>
+</body>
+</html>
